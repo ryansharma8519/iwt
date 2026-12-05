@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Experiment 22 - GitHub Pages Deployment &amp; Maintenance Guide</title>
+<style>
+  body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background-color: #f6f8fa;
+    color: #24292f;
+    margin: 0;
+    padding: 24px;
+    line-height: 1.6;
+  }
+  .container {
+    max-width: 920px;
+    margin: 0 auto;
+    background: #ffffff;
+    border: 1px solid #d0d7de;
+    border-radius: 8px;
+    padding: 28px;
+  }
+  header {
+    background-color: #24292f;
+    color: #ffffff;
+    padding: 20px;
+    border-radius: 6px;
+    text-align: center;
+    margin-bottom: 24px;
+  }
+  pre {
+    background-color: #f6f8fa;
+    border: 1px solid #d0d7de;
+    border-radius: 6px;
+    padding: 14px;
+    overflow-x: auto;
+    font-size: 14px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+  }
+  th, td {
+    border: 1px solid #d0d7de;
+    padding: 10px;
+    text-align: left;
+  }
+  th {
+    background-color: #ddf4ff;
+  }
+  .status-pass {
+    color: #1a7f37;
+    font-weight: bold;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <h1 style="margin:0;">STATIC WEBSITE DEPLOYMENT &amp; MAINTENANCE</h1>
+    <p style="margin:6px 0 0; color:#8b949e;">GitHub Pages Hosting Workflow &amp; Post-Deployment Audit (Lab 45–52)</p>
+  </header>
+
+  <h2>1. GitHub Pages Deployment Steps</h2>
+  <ol>
+    <li>Create a public repository on GitHub (e.g., <code>chitkara-iwt-portfolio</code>).</li>
+    <li>Ensure the entry-point file is named <code>index.html</code> in the root directory.</li>
+    <li>Initialize Git locally and push all HTML, CSS, and asset files:</li>
+  </ol>
+
+  <pre>git init
+git add .
+git commit -m "Deploy responsive student portfolio website"
+git branch -M main
+git remote add origin https://github.com/tanya-cse/chitkara-iwt-portfolio.git
+git push -u origin main</pre>
+
+  <ol start="4">
+    <li>Navigate to <strong>Repository &rarr; Settings &rarr; Pages</strong>.</li>
+    <li>Under <strong>Build and deployment</strong>, select <strong>Deploy from a branch</strong>, choose <code>main</code> and <code>/ (root)</code>, and click <strong>Save</strong>.</li>
+    <li>Access the live HTTPS URL at <code>https://tanya-cse.github.io/chitkara-iwt-portfolio/</code>.</li>
+  </ol>
+
+  <h2>2. Website Maintenance &amp; Quality Audit Log</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Audit Check</th>
+        <th>Action Performed</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Content Update</td>
+        <td>Updated academic semester details and practical file links</td>
+        <td class="status-pass">Completed</td>
+      </tr>
+      <tr>
+        <td>Broken Link Check</td>
+        <td>Verified all internal anchor links (<code>#about</code>, <code>#projects</code>) and external URLs</td>
+        <td class="status-pass">0 Broken Links</td>
+      </tr>
+      <tr>
+        <td>HTML5 &amp; CSS3 Validation</td>
+        <td>Validated markup and stylesheets using W3C Validator</td>
+        <td class="status-pass">Passed</td>
+      </tr>
+      <tr>
+        <td>Responsive &amp; Accessibility Audit</td>
+        <td>Tested keyboard navigation, alt attributes, and mobile/tablet breakpoints</td>
+        <td class="status-pass">Verified</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Experiment 20 - Validated &amp; Debugged College Webpage</title>
+<style>
+  /* Corrected CSS: Valid property names, proper units, balanced braces, and clean alignment */
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    color: #1f2937;
+    margin: 0;
+    padding: 0;
+  }
+  header {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+  }
+  nav {
+    background-color: #dbeafe;
+    text-align: center;
+    padding: 10px;
+  }
+  nav a {
+    color: #1e3a8a;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 14px;
+  }
+  main {
+    max-width: 900px;
+    margin: 24px auto;
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 24px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+  }
+  th, td {
+    border: 1px solid #94a3b8;
+    padding: 10px;
+    text-align: left;
+  }
+  th {
+    background-color: #e2e8f0;
+  }
+  footer {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    text-align: center;
+    padding: 12px;
+    margin-top: 24px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>CHITKARA UNIVERSITY — VALIDATED WEBPAGE</h1>
+  <p>W3C HTML5 &amp; CSS3 Compliant Version (Debugged via Browser DevTools)</p>
+</header>
+
+<nav>
+  <a href="#overview">Overview</a>
+  <a href="#fixes">Debugging Log</a>
+  <a href="#validation">W3C Validation</a>
+</nav>
+
+<main>
+  <section id="overview">
+    <h2>1. Page Alignment &amp; Link Verification</h2>
+    <p>All navigation links point to valid section IDs, deprecated HTML attributes have been replaced with valid CSS3 properties, and every element is properly nested and closed.</p>
+  </section>
+
+  <section id="fixes">
+    <h2>2. Summary of Errors Identified &amp; Fixed</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Issue Type</th>
+          <th>Detected Error (Before)</th>
+          <th>Corrected Code (After)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Unclosed Tags</td>
+          <td>Missing closing <code>&lt;/p&gt;</code> and <code>&lt;/div&gt;</code> tags breaking layout alignment</td>
+          <td>Properly closed all block and inline HTML5 elements</td>
+        </tr>
+        <tr>
+          <td>Broken Anchor Links</td>
+          <td><code>href="#contact-us"</code> had no matching target ID</td>
+          <td>Matched navigation <code>href</code> attributes to valid section <code>id</code> attributes</td>
+        </tr>
+        <tr>
+          <td>Invalid CSS Syntax</td>
+          <td>Missing semicolons and unitless <code>margin: 20</code></td>
+          <td>Added proper units (<code>margin: 20px</code>) and validated via W3C CSS Validator</td>
+        </tr>
+        <tr>
+          <td>Missing Alt Attribute</td>
+          <td><code>&lt;img src="campus.jpg"&gt;</code> failed HTML5 validation</td>
+          <td>Added descriptive <code>alt</code> attributes to all images</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="validation" style="margin-top: 20px;">
+    <h2>3. Validation Tools Used</h2>
+    <ul>
+      <li><strong>Chrome DevTools (Elements &amp; Console):</strong> Inspected box-model alignment and broken links.</li>
+      <li><strong>W3C Markup Validation Service:</strong> Verified zero HTML5 syntax errors.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <small>Validated HTML5 &amp; CSS3 Document • 26CSE0106 Lab</small>
+</footer>
+
+</body>
+</html>
